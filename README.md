@@ -1,14 +1,41 @@
 # Alex Monteiro
 
-## Olá pessoal 👋
-Sou apaixonado por resolver problemas utilizando a programação.
-Sou um Backend Developer :computer:
+## Olá! 👋
 
- :rocket:  &nbsp; Estou trabalhando na **Digiage Technologies**
- <br/> :purple_heart: &nbsp; Buscando colaborar com projetos em Back-end usando Java
- <br/> :blush: &nbsp; Posso te ajudar com APIs e proxy services 
- <br/> :computer: &nbsp; Minha stack: Java, WSO2, JavaScript, Node.js, React Native & Typescript
- <br/> 💬  &nbsp; Sobre mim: Curto tecnologias, games, Livros e seriados no Netflix e Amazon Prime.
- <br/> :email: &nbsp; Entre em contato comigo: [![Linkedin Badge](https://img.shields.io/badge/-AlexMonteiro-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/alexmonteiro97/)](https://www.linkedin.com/in/alexmonteiro97/) 
-| 
-[![Gmail Badge](https://img.shields.io/badge/-alex.mecn@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:alex.mecn@gmail.com)](mailto:alex.mecn@gmail.com)
+Sou **Backend Developer** especializado em **integração de sistemas e APIs seguras**.
+
+Ajudo empresas a conectar sistemas legados e modernos, expor APIs bem projetadas e aplicar governança e segurança (OAuth2/OIDC, API Management).
+
+### 🚀 Stack principal
+- **Node.js + TypeScript** (Express, TypeORM, Jest, Clean Architecture / camadas)
+- **Java + Spring Boot**
+- **WSO2** (API Manager, Micro Integrator, Identity Server) — certificado
+- **Sensedia** (API Management, Governança e Monitoramento)
+- Docker, Kubernetes (Helm), Azure DevOps, PostgreSQL
+
+### 💼 Atuação atual
+Analista de Sistemas Sr. (contractor) — projetos de BFF e integração.
+
+Anteriormente: desenvolvimento de proxy services e APIs de integração B2B em WSO2 (Java), APIs REST em Node.js/TypeScript e integrações na Azure.
+
+### 📌 Disponível para projetos freelancer
+- Construção de APIs e integrações (REST/SOAP)
+- Migração SOAP → REST / adoção de API Gateway
+- Consultoria em design de APIs, governança e segurança
+- Revisões de arquitetura e hardening
+
+**Posicionamento:**  
+*"Ajudo empresas a integrar sistemas e expor APIs seguras, com WSO2/Sensedia e Node.js/TypeScript."*
+
+### 📬 Contato
+- LinkedIn: [linkedin.com/in/alexmonteiro97](https://www.linkedin.com/in/alexmonteiro97/)
+- E-mail: [preencher com e-mail profissional]
+
+### 🛠️ Projetos em destaque
+- [v4test](https://github.com/lexusDev/v4test) — REST API completa (TypeScript + Docker + Jest + CRON)
+- [IgniteNodeV1](https://github.com/lexusDev/IgniteNodeV1) — API de aluguel de carros com TypeORM, Swagger e testes
+- [Novo projeto vitrine](#) — (em breve) Boilerplate de API REST profissional
+
+---
+
+⭐️ From [lexusDev](https://github.com/lexusDev)
